@@ -12,6 +12,7 @@ Single-file, zero backend, and locked down with CSP `connect-src 'none'` — you
 | --- | --- | --- | --- |
 | **[net-redact](https://github.com/netopsweekly/net-redact)** | Offline config & log redaction (and restore) for Cisco, FortiGate, Palo Alto, Windows/IIS, and Syslog | [net-redact.pages.dev](https://net-redact.pages.dev) | [GitHub](https://github.com/netopsweekly/net-redact) |
 | **[patch-runbook](https://github.com/netopsweekly/patch-runbook)** | Offline maintenance window runbook generator with pre-checks, verification & rollback for Cisco, FortiGate, PAN-OS, Windows/IIS, and VMware | [patch-runbook.pages.dev](https://patch-runbook.pages.dev) | [GitHub](https://github.com/netopsweekly/patch-runbook) |
+| **[weekly-self-check](https://github.com/netopsweekly/weekly-self-check)** | Offline weekly threat & patch self-check: match your vendors/versions against this week's verified official advisories and get read-only self-check commands (繁中 / EN) | [weekly-self-check.pages.dev](https://weekly-self-check.pages.dev) | [GitHub](https://github.com/netopsweekly/weekly-self-check) |
 
 ## Where to read and follow
 
